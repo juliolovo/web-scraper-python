@@ -1,7 +1,8 @@
 output/
 media/
-logs_execution/
+logs-execution/
 __pycache__/
+.mypy_cache/
 .venv/
 
 *.pyc

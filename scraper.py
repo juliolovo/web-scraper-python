@@ -59,9 +59,9 @@ class Scraper:
         output_cfg = self.config.get('output', {})
         self.output_root = output_cfg.get('root_dir') or 'output'
         self.data_root = output_cfg.get('data_root_dir') or self.output_root
-        self.media_root = output_cfg.get('media_root_dir') or 'media'
-        self.images_root = output_cfg.get('images_root_dir') or os.path.join(self.media_root, 'images')
-        self.logs_root = output_cfg.get('logs_root_dir') or 'logs_execution'
+        self.media_root = output_cfg.get('media_root_dir') or 'output'
+        self.images_root = output_cfg.get('images_root_dir') or os.path.join(self.output_root, 'images')
+        self.logs_root = output_cfg.get('logs_root_dir') or 'logs-execution'
         self.brand_root = self.get_brand_root(self.brand)
         self.data_dir = self.get_data_dir(self.brand)
         self.image_dir = self.get_images_dir(self.brand)

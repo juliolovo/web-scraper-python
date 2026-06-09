@@ -12,9 +12,9 @@
     "save_per_link_files": false,
     "save_combined_file": true,
     "data_root_dir": "output/data",
-    "media_root_dir": "media",
-    "images_root_dir": "media/images",
-    "logs_root_dir": "logs_execution"
+    "media_root_dir": "output",
+    "images_root_dir": "output/images",
+    "logs_root_dir": "logs-execution"
   },
   "master_page": {
     "type": "listing",

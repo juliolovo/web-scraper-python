@@ -10,7 +10,7 @@ Use the project-local virtual environment only:
 - Run project commands with `.\.venv\Scripts\python.exe`.
 - Do not use global Python environments or virtual environments outside this repository for validation.
 
-Scraper output should preserve a clean common product envelope. Do not duplicate raw scraped payloads in product output; put inspection details, source URLs, and asset provenance in `logs_execution/{brand}-log-execution.json`. Keep extracting in this priority order:
+Scraper output should preserve a clean common product envelope. Do not duplicate raw scraped payloads in product output; put inspection details, source URLs, and asset provenance in `logs-execution/{brand}-log-execution.json`. Keep extracting in this priority order:
 
 1. APIs or structured data discovered from HTML with BeautifulSoup.
 2. Static HTML with BeautifulSoup.
@@ -19,7 +19,7 @@ Scraper output should preserve a clean common product envelope. Do not duplicate
 
 - Read `README.md` before changing scraper behavior.
 - Clean product output goes in `output/data/{brand}/{brand}.json`.
-- Execution traces go in `logs_execution/{brand}-log-execution.json` and are
+- Execution traces go in `logs-execution/{brand}-log-execution.json` and are
   overwritten on every run.
 - Use `assets.images`, `assets.documents`, `assets.video`, and `assets.links` in
   execution logs. Do not write `assets.media`.

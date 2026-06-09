@@ -13,7 +13,7 @@ def apply_output_rules(scraper):
 
     configured_logs_root = _clean_path_value(scraper.config.get("logs_root_dir"))
     if not configured_logs_root or configured_logs_root == "logs":
-        scraper.logs_root = Path("logs_execution")
+        scraper.logs_root = Path("logs-execution")
 
     configured_log_slug = scraper.config.get("log_file_slug")
     if configured_log_slug:
