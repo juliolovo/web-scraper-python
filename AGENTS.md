@@ -15,6 +15,22 @@ Scraper output should preserve a clean common product envelope. Do not duplicate
 1. APIs or structured data discovered from HTML with BeautifulSoup.
 2. Static HTML with BeautifulSoup.
 3. Playwright-rendered DOM only when the previous sources do not expose the needed data.
+## Fase del proyecto
+
+**Fase: `pre-production`**. Solo cambia por orden del dueño, en un PR que edita esta línea.
+
+La fase fija el tamaño de cada PR:
+
+- `ui-prototype` y `functional-prototype`: un solo PR por fase; los ajustes entran en ese PR mientras siga abierto.
+- `pre-production`: un PR por work item o función, con la revisión completa y CI. Aquí se alcanza el MVP.
+- `production`: PR pequeños, de un cambio cada uno, con CI en verde, migraciones compatibles y plan de rollback.
+
+La IA abre el PR **listo para revisión**, ya revisado por una IA independiente, y **nunca lo aprueba ni lo
+integra**: ni `gh pr merge` (squash, rebase ni auto-merge), ni `gh pr review --approve`, ni desde la API o la
+web. La aprobación y el squash son siempre de una persona.
+
+---
+
 ## Output And Execution Logs
 
 - Read `README.md` before changing scraper behavior.
